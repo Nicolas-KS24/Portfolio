@@ -1,6 +1,6 @@
 # 💼 Portfólio — Nícolas Kauê Silva
 
-Portfólio pessoal criado para reunir meus projetos profissionais, acadêmicos e pessoais, além da minha evolução como desenvolvedor.
+Espaço onde reúno projetos que venho construindo no estágio, na faculdade e por conta própria — mais pelo gosto de programar, testar ideias e entender como as coisas funcionam por baixo dos panos.
 
 🔗 **Acesse online:** [nicolas-ks24.github.io/Portfolio](https://nicolas-ks24.github.io/Portfolio/)
 
@@ -8,7 +8,7 @@ Portfólio pessoal criado para reunir meus projetos profissionais, acadêmicos e
 
 ## 🚀 Sobre
 
-Apresenta experiências e projetos em desenvolvimento **Full-Stack**, **Mobile** e **Dados**, incluindo entregas em ambiente corporativo (estágio), projetos semestrais na Fatec Jacareí (ABP) e iniciativas pessoais.
+Junta experimentos e sistemas em **Full-Stack**, **Mobile** e **Dados**, incluindo entregas do estágio na Prefeitura de SJC, os projetos semestrais da Fatec Jacareí (ABP) e projetos pessoais feitos por curiosidade.
 
 ---
 
@@ -18,9 +18,3 @@ Apresenta experiências e projetos em desenvolvimento **Full-Stack**, **Mobile**
 - **Front-end & Mobile:** React, Flutter, Tailwind CSS, Vite
 - **Back-end & Dados:** Node.js, Express, Fastify, Spring Boot, Prisma, PostgreSQL, MySQL, MongoDB
 - **Infra & Ferramentas:** Docker, Git/GitHub
-
----
-
-## 📌 Objetivo
-
-Consolidar aprendizados práticos, documentar minha evolução técnica e servir como vitrine para oportunidades na área de desenvolvimento de software.
